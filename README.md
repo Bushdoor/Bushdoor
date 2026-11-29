@@ -84,7 +84,7 @@
 | Practice-Firmware | STM32 및 펌웨어 및 주변장치 제어 |
 | SmartHome | STM32기반 센서·액추에이터 제어 |
 | Practice-Linux | Cortex-M 펌웨어, Kernel build, Device Driver |
-| Smart-Intrusion-Detection | AI 기반 침입 감지 시스템 |
+| Intrusion-Detection-System | AI 기반 침입 감지 시스템 |
 
 ---
 
