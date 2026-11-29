@@ -80,11 +80,11 @@
 | Repository | Description |
 |---|---|
 | Practice-Python | 데이터 파이프라인·시스템 프로그래밍 |
-| Edge-Vision-Tracking | YOLO 기반 실시간 객체 탐지 및 추적 |
+| Project-WeaponTracking | YOLO 기반 실시간 객체 탐지 및 추적 |
 | Practice-Firmware | STM32 및 펌웨어 및 주변장치 제어 |
-| SmartHome | STM32기반 센서·액추에이터 제어 |
+| Project-SmartHome | STM32기반 센서·액추에이터 제어 |
 | Practice-Linux | Cortex-M 펌웨어, Kernel build, Device Driver |
-| Intrusion-Detection-System | AI 기반 침입 감지 시스템 |
+| Project-IntrusionDetection | AI 기반 침입 감지 시스템 |
 
 ---
 
